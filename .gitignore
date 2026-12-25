@@ -1,0 +1,11 @@
+# кэш Python
+__pycache__/
+*.py[cod]
+
+# виртуальные окружения
+.venv/
+venv/
+
+# служебное
+.DS_Store
+Thumbs.db
