@@ -31,7 +31,7 @@ python src/numpy_block.py   # NumPy-блок
 python src/make_charts.py   # графики (нужен matplotlib)
 ```
 
-Зависимости: Python 3, numpy, matplotlib.
+Зависимости: Python , numpy, matplotlib.
 
 ## Что получается
 
