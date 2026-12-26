@@ -1,4 +1,4 @@
-"""Построение четырёх графиков по данным Netflix в папку charts/."""
+"""Построение четырёх графиков по данным Netflix в папку charts."""
 import os
 
 import matplotlib
