@@ -1,2 +1,2 @@
-Netflix DataLens dashboard (published):
+Netflix DataLens dashboard:
 https://datalens.yandex/wgspuk0ix39ke?_share_link=public
